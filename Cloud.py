@@ -7,9 +7,6 @@ import time
 import os
 from pathlib import Path
 
-AZUL = '\033[94m'
-RESET = '\033[0m'
-
 print("\033[94m"+r"""
   _____              _                      
  |_   _|__ _ __ __ _| |__   _____  __       
